@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import React, { useState } from 'react';
 import { projects, skills } from './data.js';
 
 const github = 'https://github.com/K0fner';
